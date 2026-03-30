@@ -1,0 +1,22 @@
+{
+  "name": "baitapbuoi9",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "nodemon ./bin/www"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "~1.4.4",
+    "debug": "~2.6.9",
+    "ejs": "^5.0.1",
+    "express": "^4.22.1",
+    "express-validator": "^7.3.1",
+    "http-errors": "~1.6.3",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.1.5",
+    "morgan": "^1.10.1",
+    "multer": "^1.4.5-lts.2",
+    "nodemon": "^3.1.11"
+  }
+}
